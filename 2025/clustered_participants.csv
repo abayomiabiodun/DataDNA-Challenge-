@@ -1,0 +1,683 @@
+ID,BI Tool Used,Dataset rating,Feedback,duration_sec,cluster,persona,dbscan_cluster
+1,Power BI,5,Geoscience Dataset Challenges ,278.0,1,Detailed Analysts,0
+2,Power BI,4,More complicated,1974.0000000000002,0,Fast Explorers,0
+3,Power BI,5,Approach different areas and businesses.,243.00000000000003,1,Detailed Analysts,0
+4,Power BI,5,Industry-wise Data Challenges,143.0,1,Detailed Analysts,0
+5,Power BI,5,Yes,118.00000000000001,1,Detailed Analysts,0
+6,Power BI,4,No,49.0,0,Fast Explorers,0
+7,Power BI,5,Car Brands,2036.0000000000002,1,Detailed Analysts,0
+8,Power BI,5,More and More challenges,38.0,1,Detailed Analysts,0
+9,Power BI,5,Pharmacy,82.0,1,Detailed Analysts,0
+10,Power BI,5,Pharma related dataset,105.0,1,Detailed Analysts,0
+11,Power BI,4,More opportunities to edit data through Power Query,197.0,0,Fast Explorers,0
+12,Power BI,3,yes,312.0,0,Fast Explorers,0
+13,Power BI,5,E-Commerce Sales Data,794.0,1,Detailed Analysts,0
+14,Power BI,5,More and more challenges! ,122.00000000000001,1,Detailed Analysts,0
+15,Power BI,5,More and more challenges!,73.0,1,Detailed Analysts,0
+16,Power BI,4,Sustainable datasets that will encourage us to solve world problems through data-driven insights.,199482.0,2,Power Users,1
+17,Power BI,4,"A dataset based on academic performance, sports, or climate and the environment.",698.0,0,Fast Explorers,0
+18,Power BI,5,Stock price related data to generate Insights for better stock purchase patterns,210.0,1,Detailed Analysts,0
+19,Power BI,5,F&B Data ,17602.0,1,Detailed Analysts,0
+20,Power BI,5,HealthCare Dataset,121.00000000000001,1,Detailed Analysts,0
+21,Power BI,5,Real Estate Analysis,583.0,1,Detailed Analysts,0
+22,Tableau,4,Health,117.00000000000001,0,Fast Explorers,0
+23,"Power BI, Excel, ZoomCharts and others",4,I'm happy with the challenges so far. Thanks,2454.0,0,Fast Explorers,0
+24,Power BI,4,Financial and Supply Chain Analysis,318.0,0,Fast Explorers,0
+25,Power BI,5,Banking Data,427.0,1,Detailed Analysts,0
+26,Power BI,5,I would like to see this type of challenges more with raw data and opportunities to clean data as well,115.00000000000001,1,Detailed Analysts,0
+27,Power BI,4,"I'm not so sure, I didn't have a problem with this one.",153.0,0,Fast Explorers,0
+28,Power BI,3,More challenges,132.0,0,Fast Explorers,0
+29,Power BI,4,Different dormain away from business analytics,220.0,0,Fast Explorers,0
+30,Excel,4,Game,362.0,0,Fast Explorers,0
+31,Power BI,5,More challenges where current month etc can be used ,1254.0,1,Detailed Analysts,0
+32,Power BI,4,a bit complex data set with data modeling and calculations,131.0,0,Fast Explorers,0
+33,Power BI,5,Sports analysis - preferably a cricket test series or world cup,168.0,1,Detailed Analysts,0
+34,"Power BI, Excel, ZoomCharts and others",5,Yes,107.0,1,Detailed Analysts,0
+35,Excel,5,A more challenging dataset than previous one,356.0,1,Detailed Analysts,0
+36,Power BI,5,More Data Challenges,235.00000000000003,1,Detailed Analysts,0
+37,Power BI,4,"Keep going like this. The dataset was excellent, had a good variety of data types and also was easy to analyze.",89.0,0,Fast Explorers,0
+38,Power BI,5,Laws,79.0,1,Detailed Analysts,0
+39,Power BI,5,I would love to see more challenges involving finance and sports-related datasets. Analyzing financial trends or sports performance data would not only be exciting but also highly relevant for real-world applications!,112.0,1,Detailed Analysts,0
+40,Power BI,4,Some logistics data,175.0,0,Fast Explorers,0
+41,Power BI,5,ok,87.0,1,Detailed Analysts,0
+42,Excel,5,Some more challenging dataset,544.0,1,Detailed Analysts,0
+43,Tableau,5,Chess,129.0,1,Detailed Analysts,0
+44,Power BI,5,Continuing this.,2716.0,1,Detailed Analysts,0
+45,Power BI,4,More Sales Dataset,88.0,0,Fast Explorers,0
+46,Power BI,5,Heavy Data Cleaning and Million Rows data problem encounter and guide questions.,16943.0,1,Detailed Analysts,0
+47,Power BI,3,More on bank data analysis,186.0,0,Fast Explorers,0
+48,Power BI,4,This is my first challenge and i am happy with what i am seeing and i hope to join more as the month comes,1720.0,0,Fast Explorers,0
+49,Power BI,5,Sports Data set would be awesome ,188.0,1,Detailed Analysts,0
+50,Power BI and Excel,4,Storytelling with data emphasis,200.0,0,Fast Explorers,0
+51,Power BI,4,m,473.00000000000006,0,Fast Explorers,0
+52,Power BI,5,More data to allow for time series forecasting,24010.0,1,Detailed Analysts,0
+53,Power BI,5,It’s good ,274.0,1,Detailed Analysts,0
+54,Tableau,5,Need more real world dataset,114.0,1,Detailed Analysts,0
+55,Power BI,5,"Excited to learn and improve more from the platform, I expect a feedback or an opportunity to get minimum 10 min consultancy from a member to improve the selected report.",100.0,1,Detailed Analysts,0
+56,Power BI,4,These type of real-time datasets.,76.0,0,Fast Explorers,0
+57,Power BI,4,Sales Data set,163.0,0,Fast Explorers,0
+58,Power BI,5,Some sort of quick challenges weekly based with the monthly based ones!!,154.0,1,Detailed Analysts,0
+59,Power BI,4,"Great dataset but could use some targets to compare the data against (comp to LY, budget, target etc).  Also, better to only have complete months of data (Nov was only a few days, so I filtered it out).",202.0,0,Fast Explorers,0
+60,Power BI,5,I am really  ecstatic by participating this challenge. I eagerly waiting for the next Dataset  challenge .Thank you so much for giving me this opportunity. This project help me a lot . The more i practiced the more I unlock my inside analytical skills . Thanks a lot.,642.0,1,Detailed Analysts,0
+61,Power BI,5,Yes,5623.0,1,Detailed Analysts,0
+62,Power BI,5,Yes,84.0,1,Detailed Analysts,0
+63,Power BI and Excel,5,Election results,66.0,1,Detailed Analysts,0
+64,Power BI,5,FMCG dataset with more dimension data,121.00000000000001,1,Detailed Analysts,0
+65,Power BI,3,Lending Data,2911.0,0,Fast Explorers,0
+66,Power BI,5,Some Machine learning challenge ,237.00000000000003,1,Detailed Analysts,0
+67,Power BI,4,Larger dataset to work with.,64711.00000000001,0,Fast Explorers,-1
+68,Power BI,5,Yes,980.0000000000001,1,Detailed Analysts,0
+69,Power BI,4,Data for Hospital Performance Dashboard,200.0,0,Fast Explorers,0
+70,Power BI,5,This is my first entry so I'm still observing the process.,126.00000000000001,1,Detailed Analysts,0
+71,Power BI,4,"More data set on supply chain, inventory management, quick commerce sales, marketing analysis",149.0,0,Fast Explorers,0
+72,Power BI,5,African Population analysis,84.0,1,Detailed Analysts,0
+73,Power BI,5,-,67.0,1,Detailed Analysts,0
+74,Power BI,5,I'm content for now,126.00000000000001,1,Detailed Analysts,0
+75,Power BI,4,real world scenario,1649.0,0,Fast Explorers,0
+76,Power BI,5,Customer Engagement,84.0,1,Detailed Analysts,0
+77,Power BI,5,About Immigration data challenges,118.00000000000001,1,Detailed Analysts,0
+78,Power BI,5,"Technical data like energy consumption, equipment/machine efficiency (operational excellence/continuous improvement)",7147.0,1,Detailed Analysts,0
+79,Power BI,5,Data about Healthcare,86.0,1,Detailed Analysts,0
+80,Power BI,4,yes,250.00000000000003,0,Fast Explorers,0
+81,Power BI,5,Automobile Dataset Analysis,3068.0,1,Detailed Analysts,0
+82,Power BI and Excel,4,data on climate and how it affects consumers,541.0,0,Fast Explorers,0
+83,Power BI,5,Yes,434.0,1,Detailed Analysts,0
+84,Tableau,5,yes,1666.0,1,Detailed Analysts,0
+85,Power BI,5,analysis of product history and forecasts for the future ,141.0,1,Detailed Analysts,0
+86,Power BI,4,"Would love to get more data challenges in various use cases that involves usage of advanced techniques like AI,ML, GenAI etc",449.0,0,Fast Explorers,0
+87,Tableau,5,Health domain ,112.0,1,Detailed Analysts,0
+88,Power BI,5,They are good,137.0,1,Detailed Analysts,0
+89,Power BI,5,"e-commerce, marketing & Ads datasets",189.0,1,Detailed Analysts,0
+90,Power BI,5,"e-commerce, Marketing and Ads Datasets (I have resubmitted the form due to technical issue)",122.00000000000001,1,Detailed Analysts,0
+91,Power BI,3,Different Tables to learn relationships,1449.0,0,Fast Explorers,0
+92,Power BI,5,boutique ,116.00000000000001,1,Detailed Analysts,0
+93,Power BI,5,Marketing analysis,108.0,1,Detailed Analysts,0
+94,Power BI,4,Amazon Data set,1630.0,0,Fast Explorers,0
+95,Power BI,5,"To be more detailed in terms of columns usage, as many participants have no idea of the domain.",1494.0,1,Detailed Analysts,0
+96,Power BI,5,Yes,221.0,1,Detailed Analysts,0
+97,Power BI,4,"Nothing so far, this is my first challenge.",1504.0,0,Fast Explorers,0
+98,Power BI,5,Any interesting theme :),684.0,1,Detailed Analysts,0
+99,Power BI,5,More challenging datasets,3521.0,1,Detailed Analysts,0
+100,Power BI,5,It's been amazing with new challenging and important datasets. Keep doing what you are doing. ,79982.0,1,Detailed Analysts,-1
+101,Power BI,5,SUbmitting More than one page ,1649.0,1,Detailed Analysts,0
+102,Power BI,5,"SPorts related, may be cricket world cup",160.0,1,Detailed Analysts,0
+103,Power BI,5,More of health datasets,664.0,1,Detailed Analysts,0
+104,Power BI,4,SPORTS(CRICKET),92.0,0,Fast Explorers,0
+105,Power BI,5,Analisis de compras,91.0,1,Detailed Analysts,0
+106,Power BI,5,Compras,46.0,1,Detailed Analysts,0
+107,Power BI,4,Something related to Supply chain,154.0,0,Fast Explorers,0
+108,Power BI,5,More complex datasets,96.0,1,Detailed Analysts,0
+109,Power BI,5,"Yes, I would be delighted to participate in the DataDNA Challenges.",224.0,1,Detailed Analysts,0
+110,Power BI,5,A Dataset on mental Health,21085.0,1,Detailed Analysts,0
+111,Power BI,5,Marketing campaign Analysis ,108.0,1,Detailed Analysts,0
+112,Power BI,3,Complete Dataset,108.0,0,Fast Explorers,0
+113,Power BI and Excel,5,Telco related Datasets,290.0,1,Detailed Analysts,0
+114,Power BI,5,Yes that was such a great experience. I want to see myself in the future challenges as well.,403.0,1,Detailed Analysts,0
+115,Power BI,4,More challenging,563.0,0,Fast Explorers,0
+116,Power BI,5,HR Data,218.0,1,Detailed Analysts,0
+117,Power BI,4,"Great work, maintain consistency!",207436.0,2,Power Users,-1
+118,Power BI,5,More challenges,235.00000000000003,1,Detailed Analysts,0
+119,Power BI,2,"real life example, be able to request more data!",44.0,0,Fast Explorers,0
+120,Power BI,3,"Thanks for creating this challenge activity. In the future I would love to see dataset with variable insights and more logical one. For this dataset, it seems like all the value is divided equally so there are not much meaningful insights. For example there are not much different between sales between the day of the week, not big different between total sale, revenue, quantity between age group. Also percentage of product category bought by Male and Female are not much different. For the product category, that would be good if there are some more category group. There are one thing in the dataset that does not make sense is the shipping fee, if the customer by more than one product by 1 purchase, the shipping fee should be should be charge 1 time (not multiple time as product quantity) because it would be shipped at once for the whole order. Hopefully my feedback would be value to the team. The dataset should be more clear and can help to create more various insights. ",591.0,0,Fast Explorers,0
+121,Power BI,5,Like new featured datasets,4062.0000000000005,1,Detailed Analysts,0
+122,Power BI,5,I’d love to see future challenges focused on ride-hailing companies and quick grocery delivery services datasets.,455.0,1,Detailed Analysts,0
+123,Tableau,5,More challanges on real world data. ,157.0,1,Detailed Analysts,0
+124,Power BI,5,Any call center data,129.0,1,Detailed Analysts,0
+125,Power BI,5,,56.0,1,Detailed Analysts,0
+126,Power BI,5,"Maybe a healthcare dataset that relates to diseases and drug administered, status of outcomes, dosage and prescriptions, drug company, doctors, and hospital occupancy, healthcare provider, healthcard vs cash vs credit card, locations, hospital locations., hospital departments, patient IDs and demographics, trended by at least 3 years.  Haha I hope it is not too much to ask! :-)",490.00000000000006,1,Detailed Analysts,0
+127,Power BI,4,yes,13223.0,0,Fast Explorers,0
+128,Power BI,4,I would like to see challanges regarding Market Analysis,131.0,0,Fast Explorers,0
+129,Power BI,4,Yes,117.00000000000001,0,Fast Explorers,0
+130,Power BI,5,"Yes, Improving by practice and participation",197.0,1,Detailed Analysts,0
+131,Power BI,5,Certificates for participant,309.0,1,Detailed Analysts,0
+132,Power BI,3,"""I’d love to see future DataDNA challenges include real-time datasets for dynamic analysis and themes like sustainability or public health to drive impactful insights!""",482.00000000000006,0,Fast Explorers,0
+133,Power BI,5,Any thing where we can learn ,334.0,1,Detailed Analysts,0
+134,Power BI,4,More complete data,167.0,0,Fast Explorers,0
+135,"Power BI, Excel, ZoomCharts and others",5,"Pharmaceutical Data,Sales Data,Bank Data,Sports Data",83.0,1,Detailed Analysts,0
+136,Power BI,5,The ones presented so far have been great and have allowed us to develop our technical skills as well as our soft skills. Real-life use cases will always be of great benefit to continue advancing in this fascinating world of data.,287.0,1,Detailed Analysts,0
+137,Power BI,3,Payroll analysis,399.0,0,Fast Explorers,0
+138,Power BI,5,None,42.0,1,Detailed Analysts,0
+139,Power BI,5,More datasets on real-world problems,164.0,1,Detailed Analysts,0
+140,Power BI,5,"Movies data set, sports, ",2564.0,1,Detailed Analysts,0
+141,Power BI,5,E-Commerce,4483.0,1,Detailed Analysts,0
+142,Power BI,5,A project testing other skills. Such as knowledge of SQL,787.0,1,Detailed Analysts,0
+143,Power BI,4,"its a so simple and easy dataset ,i like to hard one like netflix ,spotify , hotstar data analysis dataset.its to great to see in future.",234.00000000000003,0,Fast Explorers,0
+144,Power BI,5,Publisher Dataset,896.0,1,Detailed Analysts,0
+145,Power BI,3,Yes,164.0,0,Fast Explorers,0
+146,Power BI,5,"Frequent challenge, more like a monthly or quarterly challenge.",465.00000000000006,1,Detailed Analysts,0
+147,Power BI,3,A little Complicated Datasets,110.0,0,Fast Explorers,0
+148,Power BI,2,-,9344.0,0,Fast Explorers,0
+149,Power BI,4,HR dataset challenges,1189.0,0,Fast Explorers,0
+150,Power BI,4,I would like to see a fraud related dataset.,1088.0,0,Fast Explorers,0
+151,Power BI,5,Real-World Impact Themes,1220.0,1,Detailed Analysts,0
+152,Power BI,2,Nothing,22918.0,0,Fast Explorers,0
+153,Power BI,4,The DataDNA Dataset Challenges have been a fantastic way to engage the data community and showcase the power of data visualization,297.0,0,Fast Explorers,0
+154,Power BI,5,Financial topics,617.0,1,Detailed Analysts,0
+155,Power BI,3,The program is great,9267.0,0,Fast Explorers,0
+156,Power BI,5,Health Dataset Challenge,14806.000000000002,1,Detailed Analysts,0
+157,Power BI,4,More real world scenarios.,3560.0,0,Fast Explorers,0
+158,Power BI,5,I would love to see challenges on healthcare,38835.0,1,Detailed Analysts,0
+159,Power BI,3,Sports related Dataset ,740.0,0,Fast Explorers,0
+160,Power BI,4,"A more detailed datasets, this one lacked customer IDs",566.0,0,Fast Explorers,0
+161,Power BI,4,An extension of the submission deadlines. Simply because of busy professiaonals,3897.0000000000005,0,Fast Explorers,0
+162,Power BI,5,More Financial Dataset,204.0,1,Detailed Analysts,0
+163,Power BI,4,AI or AI Tools Related Data,204.0,0,Fast Explorers,0
+164,Power BI,5,Crypto Market Analysis,1012.0000000000001,1,Detailed Analysts,0
+165,Power BI,5,Automobile Data Set,201.0,1,Detailed Analysts,0
+166,Power BI,5,More challenging questions!,456.0,1,Detailed Analysts,0
+1,Power BI,4,Working with finance related dataset,352.0,0,Fast Explorers,0
+2,Power BI,3,Health related Dataset  ,174.0,0,Fast Explorers,0
+3,Power BI and Excel,5,Technical Data i.e Operation Equipment Efficiency (OEE),175.0,1,Detailed Analysts,0
+4,Power BI,4,natural phenomena,25362.0,0,Fast Explorers,0
+5,Power BI,5,Yes,294.0,1,Detailed Analysts,0
+6,Power BI,4,Fast food chain dataset.,616.0,0,Fast Explorers,0
+7,Power BI,5,COMPLEX DATA,126.00000000000001,1,Detailed Analysts,0
+8,Power BI,4,"Healthcare analytics dataset with doctors, hospitals, payment info or insurance, outcomes, drug names",128.0,0,Fast Explorers,0
+9,Power BI,4,,3776.0000000000005,0,Fast Explorers,0
+10,Power BI,4,Yes,65.0,0,Fast Explorers,0
+11,Power BI,4,Health domain datasets,124.00000000000001,0,Fast Explorers,0
+12,Power BI,4,,182497.0,2,Power Users,1
+13,Power BI,5,Same set of challenges,7479.000000000001,1,Detailed Analysts,0
+14,Power BI,4,New experience,163.0,0,Fast Explorers,0
+15,Power BI,5,"Anything - you guys are doing great, I've been following you and your challenges for a while!",193.0,1,Detailed Analysts,0
+16,Power BI,5,,120.00000000000001,1,Detailed Analysts,0
+17,Power BI,4,new challanges,1892.0000000000002,0,Fast Explorers,0
+18,"Power BI, Excel, ZoomCharts and others",4,Not for profit dataset such as for aged care,110.0,0,Fast Explorers,0
+19,Power BI,5,Oil & Gas movement,48771.0,1,Detailed Analysts,0
+20,Power BI,5,Healthcare dataset,162.0,1,Detailed Analysts,0
+21,Power BI,5,Large dataset ,125.00000000000001,1,Detailed Analysts,0
+22,Power BI,3,Real world dataset ,105.0,0,Fast Explorers,0
+23,Power BI,5,Customer Churn,279.0,1,Detailed Analysts,0
+24,Power BI,2,Sure,2311.0,0,Fast Explorers,0
+25,Power BI,5,Publishing ,738.0,1,Detailed Analysts,0
+26,Power BI,3,IPL ,82.0,0,Fast Explorers,0
+27,Power BI,5,"I'd love to see challenges with real-world datasets that focus on actionable insights, like customer behavior analysis, market trends, or sustainability impacts.",295.0,1,Detailed Analysts,0
+28,Power BI,5,Chess,72.0,1,Detailed Analysts,0
+29,Power BI,5,na,152.0,1,Detailed Analysts,0
+30,Power BI,5,Clinical Data,154.0,1,Detailed Analysts,0
+31,Power BI,5,Loan Analysis,1890.0000000000002,1,Detailed Analysts,0
+32,Power BI,5,E-Commerce,1396.0,1,Detailed Analysts,0
+33,Power BI,3,Fun Challenges,1192.0,0,Fast Explorers,0
+34,Power BI,5,Marketing dataset,148.0,1,Detailed Analysts,0
+35,Power BI,4,More opportunities to make use of DAX,82.0,0,Fast Explorers,0
+36,Power BI,5,More amazing real life datasets ,209.0,1,Detailed Analysts,0
+37,Power BI and Excel,5,Election Data,50.0,1,Detailed Analysts,0
+1,Power BI,4,Finance dataset,212.0,0,Fast Explorers,0
+2,Power BI and Excel,5,Car sales with images,3805.0000000000005,1,Detailed Analysts,0
+3,Power BI,5,"As a beginner and starting out my career in Data Analytics, I like to see more challenges that will be a training ground for someone like me to think critically and creatively.",163.0,1,Detailed Analysts,0
+4,Power BI,5,"I would love to see future DataDNA Dataset Challenges incorporate diverse and real-world datasets across various domains, such as sustainability, health, education, or technology. This would provide participants with opportunities to tackle data challenges that have meaningful and impactful applications.",950.0000000000001,1,Detailed Analysts,0
+5,Power BI,5,Yes,6116.0,1,Detailed Analysts,0
+6,Power BI,5,Sustainability Reports,14032.0,1,Detailed Analysts,0
+7,Tableau,5,Health related challenge,162.0,1,Detailed Analysts,0
+8,Power BI,3,"Some soccer stats, perhaps even Premier League ones!!",93.0,0,Fast Explorers,0
+9,Power BI,5,Clear Data Definition. ,106.0,1,Detailed Analysts,0
+10,"Power BI, Excel, ZoomCharts and others",3,"Longer time periods, less unnecessary data entries",218.0,0,Fast Explorers,0
+11,Power BI,5,Health Dataset Challenges.,198.0,1,Detailed Analysts,0
+12,Power BI,4,,1280.0,0,Fast Explorers,0
+13,Power BI,5,Health Care Dataset,135.0,1,Detailed Analysts,0
+14,Power BI,5,based on supply chain ,159.0,1,Detailed Analysts,0
+15,Tableau,5,cruiselines or airlines data with at least 2 years of data for YoY comparison and also world indicators data,8393.0,1,Detailed Analysts,0
+16,Power BI,5,I am exicted to do more dataset challenges,9851.0,1,Detailed Analysts,0
+17,Power BI,4,Social media or human behavior related datasets,1838.0000000000002,0,Fast Explorers,0
+18,Power BI,5,The challenges include forecasts & predictive analysis.,299.0,1,Detailed Analysts,0
+19,Power BI,4,Football Dataset,753.0,0,Fast Explorers,0
+20,Power BI,5,yes,2876.0,1,Detailed Analysts,0
+21,Power BI,3,More clearly laid out requirements from data visualization standpoint that would require participants to use DAX and data manipulation techniques in detail.,436.0,0,Fast Explorers,0
+22,Power BI,4,More Datasets from the Health Domain,137.0,0,Fast Explorers,0
+23,Power BI,3,More opportunities to make use of DAX,33.0,0,Fast Explorers,0
+24,Power BI,5,Data Transformation,127.00000000000001,1,Detailed Analysts,0
+25,Power BI,4,Stock Market,17511.0,0,Fast Explorers,0
+26,Tableau,4,"Would like to see some fun challenges in addition to the more ""corporate"" ones we seem to get lately.",131.0,0,Fast Explorers,0
+27,Power BI,5,NBA Analysis,262.0,1,Detailed Analysts,0
+28,Power BI,4,Something Related to Gaming,24522.0,0,Fast Explorers,0
+29,Power BI,4,"I’d love to see datasets covering different industries like stock market analysis, e-commerce trends, healthcare insights, climate data, cybersecurity incidents, and AI advancements. This would help me explore diverse data types, understand industry-specific patterns, and enhance my analytical skills across multiple domains",2885.0,0,Fast Explorers,0
+30,Power BI,4,Loyalty Program Dataset,329.0,0,Fast Explorers,0
+31,Power BI,5,Marketing dataset,292.0,1,Detailed Analysts,0
+32,Power BI,5,"Bank Analysis (Churn, Loans, Deposits)",75.0,1,Detailed Analysts,0
+33,Power BI,5,Yes,103.0,1,Detailed Analysts,0
+34,Power BI,5,Realtime data ,611.0,1,Detailed Analysts,0
+35,Power BI,5,More Challenges,237.00000000000003,1,Detailed Analysts,0
+36,Power BI,5,Would love a dataset around a business operation,1269.0,1,Detailed Analysts,0
+37,Power BI,5,more of good interesting dataset,1008.0000000000001,1,Detailed Analysts,0
+38,Power BI,5,Dataset requiring Statistical Approaches so we can practice regression and any other statistical method ,1070.0,1,Detailed Analysts,0
+39,Power BI,5,Twitch,37508.0,1,Detailed Analysts,0
+40,Tableau,5,More Gov Data,67.0,1,Detailed Analysts,0
+41,Power BI,5,"Data bases with relation, to be able to practice with different tables.",22.0,1,Detailed Analysts,0
+42,Power BI,4,"Holiday themed, especially holidays from around the world.",999.0000000000001,0,Fast Explorers,0
+43,Power BI,5,International delivery dataset ,1068.0,1,Detailed Analysts,0
+44,Power BI and Excel,3,"Stock Market, Soccer",59.00000000000001,0,Fast Explorers,-1
+45,Power BI,3,It's really a very good initiative. In future by participating this challenge every one will learn and implement more on it.,223.0,0,Fast Explorers,0
+46,Power BI,4,Food and beverages,154.0,0,Fast Explorers,0
+47,Power BI,5,"I would you like to see about Church, Environment, Health and Safety work?",794.0,1,Detailed Analysts,0
+48,Power BI,4,More industry focused datasets.,422.0,0,Fast Explorers,0
+49,Power BI,5,Amazon Sales Data,53.0,1,Detailed Analysts,0
+50,Power BI,3,More analysis direction ,86.0,0,Fast Explorers,0
+51,Power BI,4,IPL DATASETS,91.0,0,Fast Explorers,0
+52,Power BI,5,It's good already,153.0,1,Detailed Analysts,0
+53,Power BI,5,"This is my first time working on Power BI tool and attending this type of competition. Hope to look for more competition so that I can improve my caliber. But one thing to inform you guys here, with the license we can add only visual chart at time. I hope in future, in single page, we'll get access to use all type of visual chart for one dashboard. ",287.0,1,Detailed Analysts,0
+54,Power BI,5,"For future #DataDNA challenges, I'd love HR analytics datasets employee turnover predictors, hybrid work productivity, or skills gap analysis!",2039.0000000000002,1,Detailed Analysts,0
+55,Power BI,4,Yes,940.0000000000001,0,Fast Explorers,0
+56,"Power BI, Excel, ZoomCharts and others",4,Bank Data,55.0,0,Fast Explorers,0
+57,Power BI,5,"For future #DataDNA challenges, I'd love HR analytics datasets—employee turnover predictors, hybrid work productivity, or skills gap analysis!",749.0,1,Detailed Analysts,0
+58,Power BI,5,climate or natural disasters,474.00000000000006,1,Detailed Analysts,0
+59,Power BI,5,Yes ! I wish to participate from last 6 month in this challenge lastly i made it thank for providing this challenge ,301.0,1,Detailed Analysts,0
+60,Power BI,5,YES,182.0,1,Detailed Analysts,0
+61,Power BI,5,Sales Dashboard,603.0,1,Detailed Analysts,0
+62,Power BI,4,Double Page Reports,2361.0,0,Fast Explorers,0
+63,Power BI,5,More of this kind of challenge,7852.000000000001,1,Detailed Analysts,0
+64,Power BI,4,Sales Dataset,132.0,0,Fast Explorers,0
+65,Power BI,5,"Agriculture, Risk assessment, Fraud Analysis ",213.0,1,Detailed Analysts,0
+66,Power BI,5,I will like to see more entertaining datasets,32475.000000000004,1,Detailed Analysts,0
+67,Power BI,4,Multiple report pages,89.0,0,Fast Explorers,0
+68,Power BI,5,Group challenges,199.0,1,Detailed Analysts,0
+69,Power BI,3,Sport related dataset,112.0,0,Fast Explorers,0
+1,Power BI,5,No recommendations  for  now.  DataDNA Dataset Challenges is supper  useful,790.0,1,Detailed Analysts,0
+2,Power BI,5,Finance and Accounting Dataset,145.0,1,Detailed Analysts,0
+3,Power BI,4,Yes,212.0,0,Fast Explorers,0
+4,Power BI,4,"Pandemic Data, Factory Data",184.0,0,Fast Explorers,0
+5,Power BI,5,Election Result,739.0,1,Detailed Analysts,0
+6,Tableau,4,Any,50.0,0,Fast Explorers,0
+7,Power BI,4,I’d love to see more real-world business scenarios,295.0,0,Fast Explorers,0
+8,Power BI,5,Jobseekers dataset,522.0,1,Detailed Analysts,0
+9,Power BI,4,Google analytics data,185.0,0,Fast Explorers,0
+10,Power BI,5,Banking,93.0,1,Detailed Analysts,0
+11,Power BI,5,Dataset for risky analysis and employers turnover.,326.0,1,Detailed Analysts,0
+12,"Power BI, Excel, ZoomCharts and others",5,More Challenges,373.0,1,Detailed Analysts,0
+13,Power BI,5,,484.00000000000006,1,Detailed Analysts,0
+14,Power BI,5,Real-world data involving a real-world problem that would be revolutionary to solve using data analysis. L,3890.0000000000005,1,Detailed Analysts,0
+15,Power BI,5,More healthcare dataset,151.0,1,Detailed Analysts,0
+16,Power BI,5,Finance Domain Challenges,3705.0000000000005,1,Detailed Analysts,0
+17,Power BI,5,Dataset with Targets,454.0,1,Detailed Analysts,0
+18,Power BI,4,More healthcare and financial dataset ,188.0,0,Fast Explorers,0
+19,Power BI,5,"I would love to see more challenges focusing on real-world business scenarios, especially in areas like supply chain, finance, and public policy.  It would also be great to explore datasets that include unstructured data or require more advanced data cleaning—this would simulate real-life data issues and help sharpen practical BI skills.  Lastly, having small optional collaboration or team-based components could foster more community learning and idea-sharing.",56297.0,1,Detailed Analysts,0
+20,Power BI and Excel,5,Yes,216.0,1,Detailed Analysts,0
+21,Power BI,4,A SaaS Analytics,1070.0,0,Fast Explorers,0
+22,Excel,4,,3957.0000000000005,0,Fast Explorers,0
+23,Power BI,4,i would like to see more challenges,4677.0,0,Fast Explorers,0
+24,Power BI,4,"The previous entry was by mistake, consider this as a correct once. about the question i would like to see more comprehensive dataset for sharp our data skill. thanks",3960.0000000000005,0,Fast Explorers,0
+25,"Power BI, Excel, ZoomCharts and others",2,Datasets that contain more pronounced differences. Most of the data in this case did not contain substantial differences (as would IRL data),1554.0,0,Fast Explorers,2
+26,Tableau,5,Environmental & Climate Data,1215.0,1,Detailed Analysts,0
+27,Power BI,5,Banking,102.0,1,Detailed Analysts,0
+28,Power BI,5,"Personally, I’d be excited to explore regular topics like: Public policy or education-related insight",3373.0,1,Detailed Analysts,0
+29,Power BI,5,Finance,99.0,1,Detailed Analysts,0
+30,Power BI,5,More challenging datasets,101.0,1,Detailed Analysts,0
+31,Power BI,5,More challenges and Education on how to build in public,248.00000000000003,1,Detailed Analysts,0
+32,Power BI,5,"This is an excellent Opportunity, I would like to see more data from the Energy Sector ",906.0,1,Detailed Analysts,0
+33,Power BI,5,Policy making dataset ,70.0,1,Detailed Analysts,0
+34,Power BI,4,nothing special,120.00000000000001,0,Fast Explorers,0
+35,Power BI,5,Inventory and stock management datasets,1240.0,1,Detailed Analysts,0
+36,Power BI,4,I would like to see the data related to the sport ,978.0000000000001,0,Fast Explorers,0
+37,Power BI,5,"I’d love to see future challenges focus on real-world datasets from the Real Estate, banking and fintech space—such as payment transactions, loan, fraud detection, or customer behavior analytics. Datasets that simulate process inefficiencies or require identifying trends, anomalies, or automation opportunities would be especially valuable, as they reflect day-to-day challenges in operations and compliance",1898.0000000000002,1,Detailed Analysts,0
+38,Power BI,5,Real Datasets on existing trends would be fun,110.0,1,Detailed Analysts,0
+39,Power BI,4,nothing special,110.0,0,Fast Explorers,0
+40,Power BI,3,The healthcare dataset was not proper. It didnt looked like real world dataset. Please improve the quality of data so that we can find paterns in it.,251.00000000000003,0,Fast Explorers,0
+41,Power BI,3,Business Dataset,58.00000000000001,0,Fast Explorers,0
+42,Power BI,5,I would like to see more winning rewards to encourage the challengers!,450.0,1,Detailed Analysts,0
+43,Power BI,4,More healthcare datasets,42309.0,0,Fast Explorers,0
+44,Power BI,5,yes,259.0,1,Detailed Analysts,0
+45,Power BI,5,Yes,146.0,1,Detailed Analysts,0
+46,Power BI,4,Sustainability,1625.0,0,Fast Explorers,0
+47,Tableau,2,"This data was very simple and was obviously created using AI. Most of the fields were having almost similar values and the doctors columns was very irrelevant. In a positive way it is good to have your hands on such data, but in future looking forward to more real-world datasets that Onyx is known for. Something which keeps Onyx different from others is the good data provided. Looking forward for the next challenge.",170.0,0,Fast Explorers,-1
+48,Excel,5,No suggestion,1083.0,1,Detailed Analysts,0
+49,Power BI,4,More opportunities to make use of DAX,39.0,0,Fast Explorers,0
+50,Power BI,4,"Mutliple datasets , that gives more knowledge Data modelling and Insights",147.0,0,Fast Explorers,0
+51,Power BI,5,Multiple data that allows data modelling,88.0,1,Detailed Analysts,0
+52,Power BI,3,EV cars,656.0,0,Fast Explorers,0
+53,Power BI and Excel,4,"I'd love to see future challenges feature datasets from the e-commerce industries, as they offer rich data and interesting problems.",282.0,0,Fast Explorers,0
+54,Power BI,4,I would like to see some data about project management,2263.0,0,Fast Explorers,0
+55,Power BI,4,I’d love to explore a predictive model for patient readmissions. I would love to analyze health disparities across regions. This could help hospitals plan better and improve patient outcomes — both clinically and financially.,149.0,0,Fast Explorers,0
+56,Power BI,5,datasets with more number of tables which can help in improving data modelling skill,14505.0,1,Detailed Analysts,0
+57,Power BI,5,"I would like to see most Curious data and AI/ML Ready Datasets, for those who want to go beyond BI, introduce datasets that can be used for basic machine learning or predictive analytics.",523.0,1,Detailed Analysts,0
+58,Power BI,5,I would like to explore various types of domains dataset challenges.,137.0,1,Detailed Analysts,0
+59,Power BI,5,"Sustainability & Climate Data, Smart Cities & Urban Mobility, E-commerce & Consumer Behavior",1498.0,1,Detailed Analysts,0
+60,Power BI,5,Sports Dataset,3115.0,1,Detailed Analysts,0
+61,Power BI,5,Just keep doing more and improving!!,108.0,1,Detailed Analysts,0
+62,Power BI,3,Sales dataset,71.0,0,Fast Explorers,0
+63,Power BI,5,Great,64.0,1,Detailed Analysts,0
+64,Power BI,5,Keep Doing this challenge. Don’t Stop this ,114.0,1,Detailed Analysts,0
+65,Power BI,4,Yes,192.0,0,Fast Explorers,0
+66,Power BI,5,Yes,182.0,1,Detailed Analysts,0
+67,Power BI,5,For a DataDNA challenge addressing real-world business problems like Analyzing customer churn rates and strategies to improve retention which will be the best strategy,345.0,1,Detailed Analysts,0
+68,Power BI,4,Direction of analysis ,78.0,0,Fast Explorers,0
+69,Power BI,5,Financial Market Analysis,213.0,1,Detailed Analysts,0
+70,Power BI,5,Fintech,79.0,1,Detailed Analysts,0
+71,"Power BI, Excel, ZoomCharts and others",5,Financial Dataset,140.0,1,Detailed Analysts,0
+72,Power BI,4,"This was my first entry to the challenge, and I really enjoyed it. I would love to see more real-life datasets based on current topics or industries in future challenges.",441.0,0,Fast Explorers,0
+73,Power BI,5,Environmental & Sustainability Data (Working on more DAX functions.),440.0,1,Detailed Analysts,0
+74,Power BI,4,M,60.00000000000001,0,Fast Explorers,0
+75,Power BI,5,Yes,2296.0,1,Detailed Analysts,0
+76,Power BI,5,Yes i would love to solve challenges.,93.0,1,Detailed Analysts,0
+77,Power BI,4,Sports Data,688.0,0,Fast Explorers,0
+78,Power BI,4,More Datasets from Sports,114.0,0,Fast Explorers,0
+79,Power BI,5,More complex data set with more differences and distributions,1056.0,1,Detailed Analysts,0
+80,Power BI,4,Climate Change Challenge,119.00000000000001,0,Fast Explorers,0
+81,Power BI,4,Actual and recent datasets.,532.0,0,Fast Explorers,0
+82,Power BI,4,World Mortality Rates,228.0,0,Fast Explorers,0
+83,Power BI,4,"Though this data set was not a real data set, we can still have some related medicines as per the disease. I see we just numbered and entered data in every single entry alternatively. whatever, I need to work really hard to uncover best out of any data. Since this is my new journey, my feedback may be very early too. ",1371.0,0,Fast Explorers,0
+84,Power BI,2,World Mortality,3286.0,0,Fast Explorers,0
+85,Power BI,4,Financial Trend Analysis of Stock markets,440.0,0,Fast Explorers,0
+86,Power BI,3,it shouldn't be that much balanced in most of things it was  too balanced so visuals doesn't seem good ,1473.0,0,Fast Explorers,0
+87,Power BI,5,SAAS,198.0,1,Detailed Analysts,0
+88,Power BI,3,World's mortality rate,209.0,0,Fast Explorers,0
+89,Power BI,4,Climate change related topics,342.0,0,Fast Explorers,0
+90,Power BI,4,Sickle cell mortality rate,1785.0,0,Fast Explorers,0
+91,Power BI,5,Bank Churn Analysis,121.00000000000001,1,Detailed Analysts,0
+92,Power BI,5,Natural resources related,211.0,1,Detailed Analysts,0
+93,Power BI,4,Restaurant Dataset ,74.0,0,Fast Explorers,0
+94,Power BI,5,Procurement,51.0,1,Detailed Analysts,0
+95,Power BI,4,Marketing Dataset,87.0,0,Fast Explorers,0
+96,Power BI,4,Marketing Dataset,50.0,0,Fast Explorers,0
+97,Power BI,4,E-Commerce Dataset,84.0,0,Fast Explorers,0
+98,Power BI,4,Tech data,51.0,0,Fast Explorers,0
+99,Power BI,4,yes,63.00000000000001,0,Fast Explorers,0
+100,Power BI and Excel,4,Gaming,72.0,0,Fast Explorers,0
+101,Excel,4,"Nothing for now, this is my first trial. ",11100.0,0,Fast Explorers,0
+102,Power BI,5,"Financial Literacy  Simulated bank data, loan portfolios, or spending habits.  Challenge: Detect fraud, analyze budgeting patterns, or credit scoring.",192.0,1,Detailed Analysts,0
+103,Power BI,5, ,1034.0,1,Detailed Analysts,0
+104,Power BI,4,"Movies dataset, soccer, sports in general, finances and banking",79.0,0,Fast Explorers,0
+105,Power BI,5,Yes,33315.0,1,Detailed Analysts,0
+106,Power BI,5,Yes,97.0,1,Detailed Analysts,0
+107,Power BI,4,Employee Performance,79.0,0,Fast Explorers,0
+108,Power BI,3,Nothing for now,2804.0,0,Fast Explorers,0
+109,Power BI,4,"I would like to work on a live dataset relating to economic, business or medical field.",5100.0,0,Fast Explorers,0
+110,Power BI,4,I'm happy with the challenges so far.,8130.000000000001,0,Fast Explorers,0
+111,Power BI,5,It's all good so far.,271.0,1,Detailed Analysts,0
+112,Power BI,5,More of hospital data with multiple sheets,174.0,1,Detailed Analysts,0
+113,Power BI,4,A Data set that will enable analyst to exercise their skills with slow changing dimensions,1823.0,0,Fast Explorers,0
+114,Power BI,4,Collaboration with companies that can help some students to land their dream job,1624.0,0,Fast Explorers,0
+115,Power BI,5,Larger data sets and more complexity,115.00000000000001,1,Detailed Analysts,0
+116,Power BI,5,BI Tool tips and trick,131.0,1,Detailed Analysts,0
+117,Power BI,4,more healthcare projects,216.0,0,Fast Explorers,0
+118,Power BI,5,Finance dataset,146.0,1,Detailed Analysts,0
+119,Power BI,5,"Sales, Finance",252.00000000000003,1,Detailed Analysts,0
+120,Power BI,5,The challenge is amazing. ,293.0,1,Detailed Analysts,0
+121,Power BI,5,"Banking, Aviation, Travel",656.0,1,Detailed Analysts,0
+122,Power BI,5,Products Analytics Dataset,187.0,1,Detailed Analysts,0
+123,Power BI,4,Challenging datasets... ,771.0,0,Fast Explorers,0
+124,Power BI and Excel,4,More details breakdown of the project,150.0,0,Fast Explorers,0
+125,Power BI,5,Financial Dataset Challenge,186.0,1,Detailed Analysts,0
+126,Power BI,5,Dirty dataset to improve data cleaning skills.,160.0,1,Detailed Analysts,0
+127,Power BI,4,"A more realistic dataset. For example, a sales dataset can have returning customers, that is the same customer IDs appearing more than once.",4025.0000000000005,0,Fast Explorers,0
+128,Power BI,5,"I'd love to see more datasets that simulate real-world business scenarios, like customer segmentation, sales forecasting, or workforce planning. It helps build projects that are portfolio-ready and relevant to job roles in data analytics.",178.0,1,Detailed Analysts,0
+129,Power BI,5,"More variation in data, more timeseries information, map visuals",131.0,1,Detailed Analysts,0
+130,Power BI,5,"Yes, I love to do the upcoming challenges",123.00000000000001,1,Detailed Analysts,0
+131,Power BI,5,"retail,Banking, and finance related datasets",28357.0,1,Detailed Analysts,0
+132,Power BI,5,"Yes, Definitely will participate in the challenge",65.0,1,Detailed Analysts,0
+133,Power BI,5,Car sales,409.0,1,Detailed Analysts,0
+134,Power BI,5,Crypto Challenges!,4592.0,1,Detailed Analysts,0
+135,Power BI,3,I'd like that the data dictionary is more elaborate.,3364.0,0,Fast Explorers,0
+136,Power BI,5,Finance Analysis,218.0,1,Detailed Analysts,0
+137,"Power BI, Excel, ZoomCharts and others",4,Data Mapping challenge in Power Bi,241.00000000000003,0,Fast Explorers,0
+138,Tableau,5,It would be great to not limit entries via only  LinkedIn,89285.0,1,Detailed Analysts,-1
+139,Power BI,5,Green Energy,140.0,1,Detailed Analysts,0
+140,Power BI and Excel,5,Expecting Oil and Gas or Energy Related Domain Challenges for Complex Data Analysis,2806.0,1,Detailed Analysts,0
+141,Power BI,5,yes ,178.0,1,Detailed Analysts,0
+142,Power BI,5,Finance ,79.0,1,Detailed Analysts,0
+143,Power BI,3,"Construction, Healthcare, Food Business Problems",5703.0,0,Fast Explorers,0
+144,Power BI,5,Early Childhood Development Data set,5421.0,1,Detailed Analysts,0
+145,Power BI,4,More healthcare data sets and customer service industry based data sets.,179.0,0,Fast Explorers,0
+146,Power BI,5,Sports Data Analytics,2349.0,1,Detailed Analysts,0
+147,Power BI,3,Some interesting domain datasets,233.00000000000003,0,Fast Explorers,0
+148,Power BI,5,More complex,212.0,1,Detailed Analysts,0
+149,Power BI,4,Industry-Specific Scenarios - Finance,348.0,0,Fast Explorers,0
+150,Power BI,5,Environmental & Sustainability Data ,320.0,1,Detailed Analysts,0
+151,Power BI,5,Sure ,121.00000000000001,1,Detailed Analysts,0
+152,Power BI,5,Anything that challenges me mentally ,112.0,1,Detailed Analysts,0
+153,Power BI,5,More industry related datasets,159.0,1,Detailed Analysts,0
+154,Power BI,5,"I'd love to see more datasets that simulate real-world business scenarios — like customer segmentation, sales forecasting, or workforce planning. It helps build projects that are portfolio-ready and relevant to job roles in data analytics.",207.0,1,Detailed Analysts,0
+155,Power BI,4,"Industry Specific Domain - Finance, Logistics, Retail, Supply Chain etc",91.0,0,Fast Explorers,0
+156,Power BI,3,Would like to see more domain related data challenges,94.0,0,Fast Explorers,0
+157,Power BI,5,"I would love to see future DataDNA Dataset Challenges include datasets with multiple related tables. This would help simulate real-world scenarios more closely and allow us to practice data modeling, relationships, and more complex analysis in tools like Power BI or Tableau.",186.0,1,Detailed Analysts,0
+158,Power BI,4,More educative and challenge to boost my confidence ,402.0,0,Fast Explorers,0
+159,Power BI,5,"Sales dataset, Financial dataset, Fashion domain dataset, stock movement dataset",15293.000000000002,1,Detailed Analysts,0
+160,Power BI,5,More of the same,3099.0,1,Detailed Analysts,0
+161,Power BI,5,IT Ticketing Dataset,4433.0,1,Detailed Analysts,0
+162,Power BI,5,A more end-to-end analytics project involving elements of automation using Power BI Service something along those lines.,350.0,1,Detailed Analysts,0
+163,Power BI,3,HR Functional Area or Banking Domain ,90.0,0,Fast Explorers,0
+164,Power BI,5,yes,641.0,1,Detailed Analysts,0
+165,Power BI,5,Sustainability,63.00000000000001,1,Detailed Analysts,0
+166,Excel,4,"Telecoms, McKinsey Solve Game Participant Performance Dataset, some really relatable stuff too.",39564.0,0,Fast Explorers,-1
+167,Power BI,5,"Green Energy, Space, Ocean, FMCG, Human Life Indicators",295.0,1,Detailed Analysts,0
+168,Power BI,4,yes,4666.0,0,Fast Explorers,0
+169,Power BI,5,more good feature of dataset ,1994.0000000000002,1,Detailed Analysts,0
+170,"Power BI, Excel, ZoomCharts and others",5,Opportunity to present one's submission,3743.0000000000005,1,Detailed Analysts,0
+171,Power BI,4,Human Temperaments dataset,10099.0,0,Fast Explorers,0
+172,Power BI,3,More data challenge ,265.0,0,Fast Explorers,0
+173,Power BI,5,airport dataset,4237.0,1,Detailed Analysts,0
+174,Power BI,4,Datasets from API Connections,19340.0,0,Fast Explorers,0
+175,Power BI,4,More real-world business scenarios. Datasets that simulate decision-making environments. ,209.0,0,Fast Explorers,0
+176,Power BI,5,"Would love to see datasets on retail, finance, education, or sustainability in future challenges. Also, more multi-table datasets and opportunities for forecasting or predictive analytics would be great. Loving the variety so far—keep them coming!",360.0,1,Detailed Analysts,0
+177,Tableau,5,Sports Dataset,47.0,1,Detailed Analysts,0
+178,Power BI,5,"Team-Based Challenges: Encourage collaboration by allowing team submissions, fostering teamwork and diverse perspectives in data analysis.",213.0,1,Detailed Analysts,0
+179,Power BI and Excel,5,More diverse datasets from other domains/industries,187.0,1,Detailed Analysts,0
+180,Power BI,4,Marketing Sales,88.0,0,Fast Explorers,0
+181,Power BI,4,,113.0,0,Fast Explorers,0
+182,Power BI,4,"Challenges focused on forecasting, clustering, or anomaly detection using Power BI or Python",707.0,0,Fast Explorers,0
+183,Power BI,4,"Challenges focused on forecasting, clustering, or anomaly detection using Power BI or Python",67.0,0,Fast Explorers,0
+184,Power BI,5,Performance of each participants,154.0,1,Detailed Analysts,0
+185,Power BI,5,Sport related dataset,158.0,1,Detailed Analysts,0
+1,Power BI,4,"Hi,
+For the next monthly challenge, Iâ€™d like to work with a dataset that involves more Power Query transformations or data modeling in Power BI. The context doesnâ€™t matter much to me â€” Iâ€™m mainly looking to practice those technical skills.
+Thanks in advance!",600.0,0,Fast Explorers,0
+2,"Power BI, Excel, ZoomCharts and others",2,"less holes in provided data to correctly compare data, longer time periods to show developments",600.0,0,Fast Explorers,2
+3,Power BI,4,I will love the next dataset should be a denormalised datasets. That requires cleaning and data modeling. so as to improve our data cleaning and modeling skills,600.0,0,Fast Explorers,0
+4,Power BI,5,Global Fast Food Chain Dataset,600.0,1,Detailed Analysts,0
+5,Power BI,5,Football analysis,600.0,1,Detailed Analysts,0
+6,Power BI,4,Give the prizes to the top 10,600.0,0,Fast Explorers,0
+7,Power BI,4,"Larger datasets, maybe with multiple files of Fact data
+I\'d like to have a go at loading into Fabric",600.0,0,Fast Explorers,0
+8,Power BI,5,A little bit of advance analytics,600.0,1,Detailed Analysts,0
+9,Power BI,5,"In the near future, I believe a project in the finance domain will be appreciated. Nonetheless, this month\'s was very interesting.",600.0,1,Detailed Analysts,0
+10,Power BI,4,More of healthcare and business datasets,600.0,0,Fast Explorers,0
+11,Power BI,5,More Healthcare Datasets,600.0,1,Detailed Analysts,0
+12,Power BI and Excel,4,finance domain analysis,600.0,0,Fast Explorers,0
+13,Power BI,5,"Yes, I would like to see in future DataDNA Data set Challenge.",600.0,1,Detailed Analysts,0
+14,Power BI,5,The Datesets are amazing. I am exciited to participate in future challenges as well. Also i would like if you provide the SQL challanges as well.,600.0,1,Detailed Analysts,0
+15,Tableau,5,"Iâ€™d also love to see something tied to social goodâ€”like analyzing climate change impact across countries, or identifying healthcare access gaps across rural areas. It would make our dashboards feel even more meaningful.",600.0,1,Detailed Analysts,0
+16,Power BI,5,Customer churn analysis or health and fitness trends datasets,600.0,1,Detailed Analysts,0
+17,"Power BI, Excel, ZoomCharts and others",5,"Increase the cash prize, and also introduce better incentives for runner-ups.",600.0,1,Detailed Analysts,0
+18,Power BI,5,"I am healthcare management professional dealing into clinical data, health insurance claims data to draw some perspective on top disease, costs or health risk profiling based on clinical data of the organisation undergone Annual Health Screening would be a good sample for me to practice.",600.0,1,Detailed Analysts,0
+19,Power BI,5,"To recognize active participants badges to acknowledge their improvements, also marks, out 5 give each report marks and let them know where it lost marks in email so a person know where to improve.",600.0,1,Detailed Analysts,0
+20,Power BI,5,More features,600.0,1,Detailed Analysts,0
+21,Power BI,5,"I\'d love to see more real-world business scenarios with diverse industries, especially healthcare, finance, and retail, along with richer datasets for storytelling and advanced analysis",600.0,1,Detailed Analysts,0
+22,Power BI,5,A challenge for inventory tracking and analysis,600.0,1,Detailed Analysts,0
+23,Tableau,5,Gender inequality data,600.0,1,Detailed Analysts,0
+24,Power BI,4,Sports related,600.0,0,Fast Explorers,0
+25,Power BI,3,A bit more complex dataset,600.0,0,Fast Explorers,0
+26,Power BI,5,Growth,600.0,1,Detailed Analysts,0
+27,Power BI,5,"I would like to see challenges on customer & retention analysis, inventory & supply chain, and marketing analysis",600.0,1,Detailed Analysts,0
+28,"Power BI, Excel, ZoomCharts and others",5,Election Result,600.0,1,Detailed Analysts,0
+29,Power BI,5,Post harvest losses of food,600.0,1,Detailed Analysts,0
+30,Power BI and Excel,5,you guys are doing great.,600.0,1,Detailed Analysts,0
+31,Power BI,5,Marketing & Campaign Analysis,600.0,1,Detailed Analysts,0
+32,Power BI,5,Air freight supply chain,600.0,1,Detailed Analysts,0
+33,Power BI,5,More fun & exciting challenges,600.0,1,Detailed Analysts,0
+34,Power BI,5,"This is my first one, so I\'d take anything.",600.0,1,Detailed Analysts,0
+35,Power BI,4,More complex data,600.0,0,Fast Explorers,0
+36,Power BI,5,Provide top participants opportunity to walk through their dashboards in  recorded sessions,600.0,1,Detailed Analysts,0
+37,Power BI,5,I would like to see some interesting data related to Engineering Field.,600.0,1,Detailed Analysts,0
+38,Power BI and Excel,5,A little messy data so that the participant can sharpen data cleaning skills as well.,600.0,1,Detailed Analysts,0
+39,"Power BI, Excel, ZoomCharts and others",5,Feedback form the challenge judges for room for improvement.,600.0,1,Detailed Analysts,0
+40,Power BI,4,More Challenges,600.0,0,Fast Explorers,0
+41,"Power BI, Excel, ZoomCharts and others",5,"I would love to see future DataDNA Dataset Challenges that incorporate Python and SQL tasks alongside data analysis. It would be great to work with datasets that require a mix of exploratory analysis, SQL querying, and Python scripting to derive insights or build simple models. This would help participants practice real-world, end-to-end data workflows.",600.0,1,Detailed Analysts,0
+42,Power BI,5,"I think itâ€™d be really cool if a future #DataDNA challenge focused on sports like player stats, team performance, and match results.",600.0,1,Detailed Analysts,0
+43,Power BI,5,Marketing Dataset,600.0,1,Detailed Analysts,0
+44,Tableau,5,Will love to work on a marketing campaign dataset,600.0,1,Detailed Analysts,0
+45,Power BI,4,more challenge in the futuer and more data more complex,600.0,0,Fast Explorers,0
+46,Power BI,5,Oportunity to use Power BI or SQL for the project,600.0,1,Detailed Analysts,0
+47,Tableau,5,"I want to explore Onyx\'s next challenge related to army equipment, budgeting, and military tools",600.0,1,Detailed Analysts,0
+48,Power BI,5,I would love to see more challenging and mind blowing dataset,600.0,1,Detailed Analysts,0
+49,"Power BI, Excel, ZoomCharts and others",4,more and more complex data need to more clean,600.0,0,Fast Explorers,0
+50,Power BI,4,HealthCare,600.0,0,Fast Explorers,0
+51,Power BI,5,Nothing,600.0,1,Detailed Analysts,0
+52,Power BI,5,PL Statement Analysis,600.0,1,Detailed Analysts,0
+53,Power BI,5,Data Science & Data Engineering Related Challenges,600.0,1,Detailed Analysts,0
+54,Power BI,5,I think everything is cool. instead just one thing. the candidate who doesn\'t use zoomchart they don\'t get selected as winners. can\'t we just change this criteria. I have not used zoomchart visuals in my report,600.0,1,Detailed Analysts,0
+55,Power BI,5,Logistic Dataset,600.0,1,Detailed Analysts,0
+56,Power BI,5,"Letâ€™s keep pushing boundaries with inspiring topics, richer data, and plenty of support so the community can keep leveling up together!",600.0,1,Detailed Analysts,0
+57,Power BI,5,Climate Change,600.0,1,Detailed Analysts,0
+58,Power BI,5,Election Data,600.0,1,Detailed Analysts,0
+59,Power BI,5,More entries,600.0,1,Detailed Analysts,0
+60,Power BI,5,"the challenges are such a great way to learn, apply, and share insights. Next time i would love to explore travel and hospitality related dataset.",600.0,1,Detailed Analysts,0
+61,Power BI,5,.,600.0,1,Detailed Analysts,0
+62,Power BI,5,Sports dataset,600.0,1,Detailed Analysts,0
+63,Excel,5,"Bonjour l\'Ã©quipe ðŸ‘‹ _x000D_
+Merci pour cette merveilleuse opportunitÃ©._x000D_
+Crypto Monnaie dataset.",600.0,1,Detailed Analysts,0
+64,Power BI and Excel,5,Climate change,600.0,1,Detailed Analysts,0
+65,Power BI,4,I am satisfied as of now.,600.0,0,Fast Explorers,0
+66,Power BI,4,no comment at this time!,600.0,0,Fast Explorers,0
+67,Power BI,5,I would like to see finance dataset in future.,600.0,1,Detailed Analysts,0
+68,"Power BI, Excel, ZoomCharts and others",4,more complex dataset,600.0,0,Fast Explorers,0
+69,Power BI,5,Datasets of Indian premier league,600.0,1,Detailed Analysts,0
+70,Power BI,5,I really want see some more detailed dataset to practice power bi skills,600.0,1,Detailed Analysts,0
+71,Power BI,5,"There has been a great range of featured datasets, so more of it.",600.0,1,Detailed Analysts,0
+72,Power BI,4,probably a human right data,600.0,0,Fast Explorers,0
+73,Power BI,5,Data is very clean. Didn\'t find much difficulty in finding insights.,600.0,1,Detailed Analysts,0
+74,Power BI,5,Finance/Fintech,600.0,1,Detailed Analysts,0
+75,Power BI,4,"This was my first submission, so I\'m not sure what has already been done, but I enjoy sales datasets like this one, healthcare datasets, stock datasets, or forecasting datasets.",600.0,0,Fast Explorers,0
+76,Power BI,5,financial market analysis,600.0,1,Detailed Analysts,0
+77,Power BI,3,"Athletes Performance._x000D_
+Analyzing gold prices._x000D_
+HR analysis_x000D_
+Marketing analysis",600.0,0,Fast Explorers,0
+78,Power BI,5,Bank Churn,600.0,1,Detailed Analysts,0
+79,Power BI,5,"More real-world business cases, public health, HR, finance related data",600.0,1,Detailed Analysts,0
+80,Power BI and Excel,4,"As a beginner , i would prefer dataset which need extensive cleaning as it help me to learn data handling",600.0,0,Fast Explorers,0
+81,"Power BI, Excel, ZoomCharts and others",3,Terror Dataset,600.0,0,Fast Explorers,0
+82,Power BI,3,"Projects related to Finance, Marketing and Banking.",600.0,0,Fast Explorers,0
+83,Power BI,5,None,600.0,1,Detailed Analysts,0
+84,Power BI,4,I would like to see large dataset on restaurant,600.0,0,Fast Explorers,0
+85,Power BI,4,Yes,600.0,0,Fast Explorers,0
+86,Power BI,4,"I like working with sales dataset, so I would like to see more of that",600.0,0,Fast Explorers,0
+87,Power BI,4,More Interesting datasets,600.0,0,Fast Explorers,0
+88,Power BI,5,"Really enjoyed this challenge thanks to the Onyx Data For future ones, it would be great to see:
+Multistep problems that involve storytelling from raw data to insights to business recommendations.
+Data quality or cleaning challenges, not just pre-cleaned data
+
+Looking forward to whatâ€™s nextâ€”these challenges are such a great way to learn and grow.
+
+Would you like a shorter version of this for LinkedIn or to add as a comment somewhere?
+
+
+
+You said:
+yes
+ChatGPT said:
+Hereâ€™s a shorter, LinkedIn-friendly version of your feedback:
+Really enjoyed this challengeâ€”huge thanks to the organizers! ðŸ™Œ
+In future challenges, it would be great to see:
+More real-world datasets
+Open-ended analysis questions
+Opportunities for collaboration or peer review
+A mix of data cleaning + insight generation
+These challenges are such a great way to learn and growâ€”excited for whatâ€™s next! ðŸš€
+#DataChallenge #Feedback #LearningByDoing #DataCommunity
+
+Let me know if youâ€™d like to tailor it for a specific event or audience.",600.0,1,Detailed Analysts,0
+89,Power BI,5,Finance,600.0,1,Detailed Analysts,0
+90,Power BI,5,Challenging Dataset,600.0,1,Detailed Analysts,0
+91,Power BI,4,Yes,600.0,0,Fast Explorers,0
+92,Power BI,4,More Knwladage and challenges,600.0,0,Fast Explorers,0
+93,Power BI,5,"It would also be great to incorporate multi-table datasets to encourage modeling and relationship building in Power BI, and include a business case or decision-making scenario for more context-driven analysis",600.0,1,Detailed Analysts,0
+94,Power BI,4,Dataset about Education,600.0,0,Fast Explorers,0
+95,Power BI,5,"Hi,_x000D_
+I would like to see more of e-commerce sales data",600.0,1,Detailed Analysts,0
+96,Power BI,3,More real-world challenges like these!,600.0,0,Fast Explorers,0
+97,Power BI,5,Keep it up guys!,600.0,1,Detailed Analysts,0
+98,Power BI,5,"I want to sincerely thank @OnyxData and the #dataDNA team for creating such an engaging and practical challenge._x000D_
+This experience doesnâ€™t just test technical skills â€” it encourages creativity, storytelling, and real-world problem-solving. I especially appreciate how it bridges the gap between learning and business application._x000D_
+Iâ€™d love to recommend adding even more career-building features to future challenges â€” like company case studies, mentoring sessions, or spotlighting top dashboards to potential employers. It would be a great way to help aspiring analysts grow, get noticed, and turn passion into opportunity._x000D_
+Thank you again for empowering the data community with platforms like this!",600.0,1,Detailed Analysts,0
+99,Power BI,4,this is my first submission,600.0,0,Fast Explorers,0
+100,Power BI,5,I want to see the job board.,600.0,1,Detailed Analysts,0
+101,Tableau,5,"1. A customer feedback or survey dataset.
+2. Social media or campaign performance data (for marketing analytics)
+3. Healthcare or sustainability datasets (to work on impact-driven visualizations)
+4. Something with messy data to practice cleaning and prep work.",600.0,1,Detailed Analysts,0
+102,Power BI,4,AgriBusiness and football (soccer) related challenges,600.0,0,Fast Explorers,0
+103,Power BI,5,A messy data we can clean.,600.0,1,Detailed Analysts,0
+104,Power BI,4,Businesses data of all types plus some quirky data that is out of the box but can be used to build good insights.,600.0,0,Fast Explorers,0
+105,Power BI,5,This is my first entry so none for now.,600.0,1,Detailed Analysts,0
+106,Power BI and Excel,4,Soccer Player stats,600.0,0,Fast Explorers,0
+107,Power BI,5,A job Market dataset,600.0,1,Detailed Analysts,0
+108,Power BI,4,yes,600.0,0,Fast Explorers,0
+109,Power BI and Excel,5,Business Datasets,600.0,1,Detailed Analysts,0
+110,Power BI and Excel,5,Finance project,600.0,1,Detailed Analysts,0
+111,Tableau,4,More analysis direction,600.0,0,Fast Explorers,0
+112,Power BI,5,need more tables to do data modelling,600.0,1,Detailed Analysts,0
+113,Power BI,4,I love it and appreciate to get dataset which is very helpful to be handy at tools.,600.0,0,Fast Explorers,0
+114,Power BI,5,Retail Sales Data,600.0,1,Detailed Analysts,0
+115,Power BI,4,SaaS,600.0,0,Fast Explorers,0
+116,Power BI,5,"Amazing challenge as always! _x000D_
+For future #DataDNA challenges, it would be exciting to explore:_x000D_
+Collaborative/team-based mini-challenges._x000D_
+Thanks again for pushing the data community forward.",600.0,1,Detailed Analysts,0
+117,Power BI,5,Data across all regions of the world,600.0,1,Detailed Analysts,0
+118,Power BI,5,Helping people to get a Job,600.0,1,Detailed Analysts,0
+119,Power BI,5,give visuals and storytelling,600.0,1,Detailed Analysts,0
+120,"Power BI, Excel, ZoomCharts and others",5,"âœ¨ Iâ€™d love to see future #DataDNA challenges explore real-world industry themes, such as:_x000D_
+	â€¢	ðŸŒ¿ Sustainability & ESG Reporting_x000D_
+	â€¢	ðŸ¥ Healthcare & Public Health Data_x000D_
+	â€¢	ðŸ¦ Financial Services & Customer Risk Analytics_x000D_
+	â€¢	ðŸ›ï¸ E-commerce Product & Campaign Performance_x000D_
+	â€¢	ðŸ§  AI Ethics & Bias Auditing with Data_x000D_
+_x000D_
+It would also be exciting to have:_x000D_
+	â€¢	ðŸŽ¯ Challenges focused on decision-making under constraints (e.g., budget, region, time)_x000D_
+	â€¢	ðŸ› ï¸ More hands-on scenario-based datasets that mimic actual business requests_x000D_
+	â€¢	ðŸ‘¥ Opportunities for team-based collaboration or peer reviews_x000D_
+_x000D_
+Big thanks to the Onyx Data team for consistently creating a valuable playground for data enthusiasts to learn, grow, and shine! ðŸŒðŸ“Š",600.0,1,Detailed Analysts,0
+121,Power BI,5,I would like to see in future Banking DataDNA Dataset.,600.0,1,Detailed Analysts,0
+122,Power BI,5,SPORTS,600.0,1,Detailed Analysts,0
+123,Power BI,5,Please continue this good work.,600.0,1,Detailed Analysts,0
+124,Power BI,4,More chance to demonstrate competence in DAX,600.0,0,Fast Explorers,0
+125,Power BI,5,"Iâ€™d love to see more real-world business scenarios across different industries like healthcare, logistics, or e-commerce. Also, incorporating multi-page storytelling challenges, or adding optional predictive analytics components could really enhance the learning experience.",600.0,1,Detailed Analysts,0
+126,Power BI,5,anything,600.0,1,Detailed Analysts,0
+127,Power BI,5,Jobs interview dataset,600.0,1,Detailed Analysts,0
+128,Power BI,5,"I\'d love to work with datasets that resemble what data analysts use in real jobs â€” such as e-commerce analytics, HR datasets, or financial KPIs. Also, datasets with inconsistencies or missing values would be useful to sharpen data cleaning and transformation skills.",600.0,1,Detailed Analysts,0
+129,Power BI,5,ChatGPT data analysis,600.0,1,Detailed Analysts,0
+130,Power BI,4,Web Tracking Dataset,600.0,0,Fast Explorers,0
+131,Power BI,4,I would be happy to see more complex and messy datasets which needs a lot of cleaning before building the dashboard. It will increase the competitions toughness.,600.0,0,Fast Explorers,0
+132,Power BI,5,Dataset on sustainable development,600.0,1,Detailed Analysts,0
+133,Power BI and Excel,5,More Complex data set,600.0,1,Detailed Analysts,0
+134,Power BI,5,More real-world business problems and career connections.,600.0,1,Detailed Analysts,0
+135,Power BI,5,They should give a more tougher dataset,600.0,1,Detailed Analysts,0
+136,Power BI,4,Dataset on Education and Finance,600.0,0,Fast Explorers,0
+137,Power BI,3,Any Challenging Datasets Accepted,600.0,0,Fast Explorers,0
+138,Power BI,5,Yes,600.0,1,Detailed Analysts,0
+139,Power BI,5,"Iâ€™d love to see more diverse real-world datasets with challenging multi-domain problems that encourage creative, practical solutions. Also, incorporating time-series or streaming data tasks would make it even more exciting.",600.0,1,Detailed Analysts,0
+140,Power BI,5,"I really enjoyed the current dataset â€” it was rich with possibilities and analysis opportunities._x000D_
+For future #dataDNA Dataset Challenges, Iâ€™d love to see datasets from diverse domains like HR, EdTech, and Real Estate.",600.0,1,Detailed Analysts,0
+141,Power BI,4,More company related data,600.0,0,Fast Explorers,0
+142,Power BI,3,Global dataset of the COVID-19 pandemic (2019 onwards),600.0,0,Fast Explorers,0
+143,Power BI and Excel,5,Finance related Dashboard,600.0,1,Detailed Analysts,0
+144,Power BI,5,Hospital dataset,600.0,1,Detailed Analysts,0
+145,Power BI,5,Audit database monitoring,600.0,1,Detailed Analysts,0
+146,Power BI,5,Yes,600.0,1,Detailed Analysts,0
+147,Power BI,5,More retail data challenges,600.0,1,Detailed Analysts,0
+148,Power BI,5,The challenges have been amazing so far. I would love to see more data challenges that border on education and mental health.,600.0,1,Detailed Analysts,0
+149,Power BI,4,Marketing / Advertising Campaign,600.0,0,Fast Explorers,0
+150,Power BI,4,Rh Data challenge,600.0,0,Fast Explorers,0
+151,Power BI,4,HR Data,600.0,0,Fast Explorers,0
+152,Power BI,4,more table,600.0,0,Fast Explorers,0
+153,"Power BI, Excel, ZoomCharts and others",4,Population Dataset,600.0,0,Fast Explorers,0
+154,Power BI,5,Research based dataset,600.0,1,Detailed Analysts,0
+155,"Power BI, Excel, ZoomCharts and others",4,more advanced data visualization,600.0,0,Fast Explorers,0
+156,Power BI,4,Side by side overlapped Column Charts.,600.0,0,Fast Explorers,0
+157,"Power BI, Excel, ZoomCharts and others",5,"I\'d love to see future DataDNA challenges focus including datasets with both structured and unstructured data (like reviews, images, or logs) could really help participants sharpen their end-to-end analytics and storytelling skills. It would also be great to occasionally include multi-table datasets, allowing for data modeling practice. Lastly, having a few challenges designed around predictive analytics or forecasting tasks could add a fresh layer of complexity and encourage more creative approaches.",600.0,1,Detailed Analysts,0
+158,Power BI,4,"For now, the challenge is good to go. I love it!",600.0,0,Fast Explorers,0
+159,Power BI,4,I would like to see the dataset related to the supply chain dataset and number of records in millions.,600.0,0,Fast Explorers,0
+160,Power BI,4,"Banking, Retail",600.0,0,Fast Explorers,0
+161,Power BI,5,something more dynamic,600.0,1,Detailed Analysts,0
+162,Power BI,5,Creative Challenges,600.0,1,Detailed Analysts,0
+163,"Power BI, Excel, ZoomCharts and others",4,"Challenges that mimic actual business problems across different industries like healthcare, sustainability, education, or logistics would really sharpen practical skills.",600.0,0,Fast Explorers,0
+164,Power BI,5,A data on the Telecom industry especially following the recent spike in service charges,600.0,1,Detailed Analysts,0
+165,Tableau,3,Financial DataSet,600.0,0,Fast Explorers,-1
+166,Power BI and Excel,5,"In future DataDNA Dataset Challenges, I would like to see:
+
+Diverse Data Sources: Incorporating a wider range of datasets, including emerging trends in industries like sustainability, health tech, and social impact.
+Real-World Scenarios: Challenges based on real-world problems that require innovative data solutions, helping participants apply their skills to practical situations.",600.0,1,Detailed Analysts,0
+167,Power BI,4,HR Functional Area,600.0,0,Fast Explorers,0
+168,Power BI,4,Nil,600.0,0,Fast Explorers,0
